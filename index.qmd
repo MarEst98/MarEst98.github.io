@@ -1,0 +1,31 @@
+---
+title: "Mario E. Avila-Andrade"
+pagetitle: "Mario E. Avila-Andrade"
+image: headshot.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: envelope
+      href: "mailto:mario.e.avila@outlook.com"
+    - icon: linkedin
+      href: "https://www.linkedin.com/in/mario-avila-andrade/"
+    - icon: github
+      href: "https://github.com/MarEst98"
+    - icon: file-earmark-pdf
+      text: CV
+      href: cv.pdf
+---
+
+Macro- and Financial Economist, currently working as a Research Consultant at the Inter-American Development Bank. Previously a researcher at the AQR Asset Management Institute at London Business School. Research Master's in Financial Economics from University College London. Before that, I worked in Latin American VC & PE.
+
+My primary fields of interest include Financial Economics and Macroeconomics. My secondary field of interest includes causal and structural inference in Econometrics, on a diverse range of applied settings. My specific interests revolve around studying information frictions in asset markets and its relationship with the macroeconomy. I employ mixed methods drawing from causal inference, text-as-data applications (NLP, LLM-based tools), and structural simulation.
+
+Tools: Python · Julia · R · Stata · MATLAB · SQL · LaTeX.
+
+My research interests include:
+
+1. Financial Economics: information frictions and disclosure in asset markets
+2. Macroeconomics: Credit, collateral and financial intermediation, and their implications in the macroeconomy in models of heterogenous agents.
+3. Econometrics: Causal and structural inference in a wide range of applications.

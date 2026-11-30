@@ -1,0 +1,13 @@
+---
+title: "Macroeconomic Implications of the COVID-19 Pandemic: An Analysis of Early Academic Production"
+author: "Mario E. Avila-Andrade"
+date: 2021-12-01
+description: >
+# image: covid-macro.png   # optional thumbnail
+---
+
+**Abstract.** This paper consists of a comprehensive literature survey on Macroeconomics and COVID-19. For this, I revise thirty-four papers published by the Working Paper Series of the National Bureau of Economic Research (NBER) of the United States during the four months that followed the pandemic’s outbreak (from mid-March to mid-July 2020), under the Aggregate Macroeconomic Effects category. The present analysis is primarily focused on understanding the conceptual evolution that has been driven by the conciliation between macroeconomics and epidemiology, and how certain tools of contemporary macroeconomic analysis have helped at better understanding the epidemiological process and its effects over aggregate macroeconomic outcomes. I also analyze some of the most important optimal containment policy discussions that have been drawn from such evolution, in coherence with the particular methodological characteristics that each researcher included in their model, as well as the most relevant findings obtained.
+
+Published in *Cuestiones Económicas*, 31(2), Central Bank of Ecuador.
+
+[Article (DOI)](https://doi.org/10.47550/RCE/31.2.1)

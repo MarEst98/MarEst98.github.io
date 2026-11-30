@@ -1,0 +1,35 @@
+---
+title: "Research"
+listing:
+  - id: wip
+    contents: papers/wip/*.qmd
+    type: default
+    fields: [title, description, date, author]   # add "image" back once papers have thumbnails
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+  - id: pubs
+    contents: papers/pubs/*.qmd
+    type: default
+    fields: [title, description, date, author]   # add "image" back once papers have thumbnails
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+---
+
+## Working Papers
+
+::: {#wip}
+:::
+
+## Publications
+
+::: {#pubs}
+:::
+
+## Research Assistance
+
+- Edmans, A., Gosling, T. and Jenter, D. (2026). [Sustainable Investing in Practice: Objectives, Beliefs, and Limits to Impact](https://ssrn.com/abstract=4963062). ECGI Finance Working Paper 1028/2024.
+- De Simone, R., Naaraayanan, S. L. and Sachdeva, K. (2024). Opening the Brown Box: Production Responses to Environmental Regulation. Working paper.
+- Martinez, J., Ozturk, F., Rabanal, P. and Unsal, F. (2026). [Collateral Scarcity and Bad Credit Booms](https://josebamartinez.me/pdf/CollateralScarcity.pdf). Working paper.
+- Martinez, J. and Moen-Vorum, J. (2026). Tasks to TFP: The Micro Origins of Aggregate Productivity. Working paper.
+- De Simone, R., Brugués, F., Armona, L. and Otero, S. (2024). General Equilibrium Effects of Quality Disclosure in Higher Education. Working paper.
+- Flam, R. W. (2025). [Social Media Engagement with the Business Press](https://www.rachelflam.me/working-papers). Working paper.

@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - cv.pdf
+    # - CNAME          # uncomment once you add a custom domain
+
+website:
+  title: "Mario E. Avila-Andrade"
+  site-url: "https://marest98.github.io"
+  navbar:
+    right:
+      - text: Research
+        href: research.qmd
+      - text: CV
+        href: cv.pdf
+  page-footer:
+    center: "© 2026 Mario E. Avila-Andrade"
+
+format:
+  html:
+    theme:
+      light: [litera, custom.scss]
+      dark: [darkly, custom.scss]
+    grid:
+      body-width: 720px
+    page-layout: article
+    toc: false

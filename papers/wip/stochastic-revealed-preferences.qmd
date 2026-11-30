@@ -1,0 +1,13 @@
+---
+title: "Causal Evaluation and Stochastic Revealed Preferences with Unobserved Randomness: A Structural Simulation Approach"
+author:
+  - "Mario E. Avila-Andrade"
+  - "N. Chuquimarca"
+date: 2023-06-01
+description: >
+# image: stochastic-revealed-preferences.png   # optional thumbnail
+---
+
+**Abstract.** Conventional approaches to causal inference analysis, such as the Difference-in-Differences method (DiD), are susceptible to bias due to unobserved measurement error in the data, thus distorting the inference of the effect from a given shock or intervention over a variable of interest. In this paper, consumption data is simulated to follow a situation in which a subset of a population is randomly assigned an exogenous shock to their demand for a given good in their consumption bundle at some moment of time, while suffering from measurement error. The methodology applied, recovered from Aguiar and Kashaev (2020), provides a framework for testing the causal effect of any such situation in the households' bundle of consumption, leading—given the structural nature of this methodology—to testing the change in the structure of the households' preferences and identifying an Average Treatment Effect on the Treated (ATT) set. In contrast to the bias attained by a conventional DiD reduced-form estimation, the proposed structural estimation accounts for existing unobserved measurement error in the data..
+
+Based on my master's dissertation at Universidad San Francisco de Quito. Supervisor: Victor H. Aguiar.

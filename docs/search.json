@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "July 2026\n\n\nMario E. Avila-Andrade\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJune 2023\n\n\nMario E. Avila-Andrade, N. Chuquimarca\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html#working-papers",
+    "href": "research.html#working-papers",
+    "title": "Research",
+    "section": "",
+    "text": "July 2026\n\n\nMario E. Avila-Andrade\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJune 2023\n\n\nMario E. Avila-Andrade, N. Chuquimarca\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\n\n\n\n\nMacroeconomic Implications of the COVID-19 Pandemic: An Analysis of Early Academic Production\n\n\n\n\n\n\n\n\n\n\nDecember 2021\n\n\nMario E. Avila-Andrade\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html#research-assistance",
+    "href": "research.html#research-assistance",
+    "title": "Research",
+    "section": "Research Assistance",
+    "text": "Research Assistance\n\nEdmans, A., Gosling, T. and Jenter, D. (2026). Sustainable Investing in Practice: Objectives, Beliefs, and Limits to Impact. ECGI Finance Working Paper 1028/2024.\nDe Simone, R., Naaraayanan, S. L. and Sachdeva, K. (2024). Opening the Brown Box: Production Responses to Environmental Regulation. Working paper.\nMartinez, J., Ozturk, F., Rabanal, P. and Unsal, F. (2026). Collateral Scarcity and Bad Credit Booms. Working paper.\nMartinez, J. and Moen-Vorum, J. (2026). Tasks to TFP: The Micro Origins of Aggregate Productivity. Working paper.\nDe Simone, R., Brugués, F., Armona, L. and Otero, S. (2024). General Equilibrium Effects of Quality Disclosure in Higher Education. Working paper.\nFlam, R. W. (2025). Social Media Engagement with the Business Press. Working paper."
+  },
+  {
+    "objectID": "papers/wip/stochastic-revealed-preferences.html",
+    "href": "papers/wip/stochastic-revealed-preferences.html",
+    "title": "Causal Evaluation and Stochastic Revealed Preferences with Unobserved Randomness: A Structural Simulation Approach",
+    "section": "",
+    "text": "Abstract. Conventional approaches to causal inference analysis, such as the Difference-in-Differences method (DiD), are susceptible to bias due to unobserved measurement error in the data, thus distorting the inference of the effect from a given shock or intervention over a variable of interest. In this paper, consumption data is simulated to follow a situation in which a subset of a population is randomly assigned an exogenous shock to their demand for a given good in their consumption bundle at some moment of time, while suffering from measurement error. The methodology applied, recovered from Aguiar and Kashaev (2020), provides a framework for testing the causal effect of any such situation in the households’ bundle of consumption, leading—given the structural nature of this methodology—to testing the change in the structure of the households’ preferences and identifying an Average Treatment Effect on the Treated (ATT) set. In contrast to the bias attained by a conventional DiD reduced-form estimation, the proposed structural estimation accounts for existing unobserved measurement error in the data..\nBased on my master’s dissertation at Universidad San Francisco de Quito. Supervisor: Victor H. Aguiar."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mario E. Avila-Andrade",
+    "section": "",
+    "text": "Macro- and Financial Economist, currently working as a Research Consultant at the Inter-American Development Bank. Previously a researcher at the AQR Asset Management Institute at London Business School. Research Master’s in Financial Economics from University College London. Before that, I worked in Latin American VC & PE.\nMy primary fields of interest include Financial Economics and Macroeconomics. My secondary field of interest includes causal and structural inference in Econometrics, on a diverse range of applied settings. My specific interests revolve around studying information frictions in asset markets and its relationship with the macroeconomy. I employ mixed methods drawing from causal inference, text-as-data applications (NLP, LLM-based tools), and structural simulation.\nTools: Python · Julia · R · Stata · MATLAB · SQL · LaTeX.\nMy research interests include:\n\nFinancial Economics: information frictions and disclosure in asset markets\nMacroeconomics: Credit, collateral and financial intermediation, and their implications in the macroeconomy in models of heterogenous agents.\nEconometrics: Causal and structural inference in a wide range of applications."
+  },
+  {
+    "objectID": "papers/pubs/covid-macro.html",
+    "href": "papers/pubs/covid-macro.html",
+    "title": "Macroeconomic Implications of the COVID-19 Pandemic: An Analysis of Early Academic Production",
+    "section": "",
+    "text": "Abstract. This paper consists of a comprehensive literature survey on Macroeconomics and COVID-19. For this, I revise thirty-four papers published by the Working Paper Series of the National Bureau of Economic Research (NBER) of the United States during the four months that followed the pandemic’s outbreak (from mid-March to mid-July 2020), under the Aggregate Macroeconomic Effects category. The present analysis is primarily focused on understanding the conceptual evolution that has been driven by the conciliation between macroeconomics and epidemiology, and how certain tools of contemporary macroeconomic analysis have helped at better understanding the epidemiological process and its effects over aggregate macroeconomic outcomes. I also analyze some of the most important optimal containment policy discussions that have been drawn from such evolution, in coherence with the particular methodological characteristics that each researcher included in their model, as well as the most relevant findings obtained.\nPublished in Cuestiones Económicas, 31(2), Central Bank of Ecuador.\nArticle (DOI)"
+  },
+  {
+    "objectID": "papers/wip/textual-disclosures.html",
+    "href": "papers/wip/textual-disclosures.html",
+    "title": "Textual Analysis of Corporate Disclosures and Stock Returns: Evidence from Recent U.S. Data",
+    "section": "",
+    "text": "Abstract. I re-examine the explanatory power of inter-annual textual similarity of corporate disclosures on stock performance. I study U.S. firms over the 2010-2024 period and extend the dimension of analysis along the market capitalization size distribution. Specifically, I investigate the explanatory power of within-firm year-over-year textual similarity scores on stock returns. I find that firms whose reports retain high similarity earn higher risk-adjusted returns than firms with filings with lower similarity. Furthermore, I evidence that the long-short spread built on the extreme quintiles of the similarity distribution earns positive abnormal returns when adjusting for common market factors and this predictability is particularly concentrated among small caps. I also find that inter-annual textual similarity scores are statistical predictors of future returns after controlling for several firm and filing-level variables. Coherent with prior work’s evidence on alternative samples, I find a robust but bounded effect in the cross-section of equities which is nonetheless confined to the segment where arbitrage is most costly and least scalable..\nMaster’s dissertation, University College London. Supervisor: Antonio Guarino."
+  }
+]

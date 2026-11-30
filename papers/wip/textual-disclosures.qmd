@@ -1,0 +1,15 @@
+---
+title: "Textual Analysis of Corporate Disclosures and Stock Returns: Evidence from Recent U.S. Data"
+author: "Mario E. Avila-Andrade"
+date: 2026-07-01
+description: >
+# image: textual-disclosures.png   # optional thumbnail, saved in this folder
+---
+
+**Abstract.** I re-examine the explanatory power of inter-annual textual similarity of corporate disclosures on stock performance. I study U.S. firms over the 2010-2024 period and extend the dimension of analysis along the market capitalization size distribution. Specifically, I investigate the explanatory power of within-firm year-over-year textual similarity scores on stock returns. I find that firms whose reports retain high similarity earn higher risk-adjusted returns than firms with filings with lower similarity. Furthermore, I evidence that the long-short spread built on the extreme quintiles of the similarity distribution earns positive abnormal returns when adjusting for common market factors and this predictability is particularly concentrated among small caps. I also find that inter-annual textual similarity scores are statistical predictors of future returns after controlling for several firm and filing-level variables. Coherent with prior work’s evidence on alternative samples, I find a robust but bounded effect in the cross-section of equities which is nonetheless confined to the segment where arbitrage is most costly and least scalable..
+
+Master's dissertation, University College London. Supervisor: Antonio Guarino.
+
+<!-- Add links once available, e.g.:
+[Draft (PDF)](textual-disclosures.pdf) · [SSRN](https://ssrn.com/...) · [Code](https://github.com/MarEst98/...)
+-->

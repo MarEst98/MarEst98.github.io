@@ -18,9 +18,13 @@ about:
       href: cv.pdf
 ---
 
-I am a Macro- and Financial Economist currently working as a Research Consultant at the Inter-American Development Bank. Previously I was a researcher at the AQR Asset Management Institute at London Business School. Before that, I worked in Latin American VC & PE investing across the Americas.
+I am a Financial Macroeconomist and an Applied Econometrician. 
 
-I hold a Research Master's in Financial Economics from University College London, and a MA+BA in Economics from Universidad San Francisco de Quito.
+I currently work as a Research Consultant at the Inter-American Development Bank. Previously, I was a researcher at the AQR Asset Management Institute at London Business School. 
+
+Before that, I worked in Latin American VC & PE investing in early-stage tech startups across the Americas.
+
+I hold a Research Master's in Financial Economics from University College London, and a MA/BA in Economics from Universidad San Francisco de Quito.
 
 My research interests include:
 

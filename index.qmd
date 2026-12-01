@@ -29,7 +29,7 @@ I hold a Research Master's in Financial Economics from University College London
 My research interests include:
 
 1. Financial Economics: information frictions and disclosure in asset markets
-2. Macroeconomics: Credit, collateral and financial intermediation, and their implications in the macroeconomy in models of heterogenous agents.
+2. Macroeconomics: Credit, collateral and financial intermediation, and their implications in the macroeconomy in heterogenous agents' models.
 3. Econometrics: Causal and structural inference in a wide range of applications.
 
 Tools: Python · Julia · R · Stata · MATLAB · SQL · LaTeX.
